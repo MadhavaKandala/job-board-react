@@ -1,0 +1,550 @@
+{
+    "jobs": [
+        {
+            "id": 1,
+            "title": "Senior Frontend Developer",
+            "companyId": 1,
+            "companyName": "Tech Solutions Inc.",
+            "location": "New York, NY",
+            "jobType": "Remote",
+            "salary": 150000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "React",
+                "TypeScript",
+                "Tailwind CSS"
+            ],
+            "postedDate": "2024-02-15T10:00:00Z"
+        },
+        {
+            "id": 2,
+            "title": "Junior Backend Engineer",
+            "companyId": 2,
+            "companyName": "Data Flow Systems",
+            "location": "San Francisco, CA",
+            "jobType": "Onsite",
+            "salary": 95000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Node.js",
+                "PostgreSQL",
+                "Docker"
+            ],
+            "postedDate": "2024-02-16T11:30:00Z"
+        },
+        {
+            "id": 3,
+            "title": "Full Stack Developer",
+            "companyId": 3,
+            "companyName": "InnoVentures",
+            "location": "Austin, TX",
+            "jobType": "Hybrid",
+            "salary": 120000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "React",
+                "Node.js",
+                "TypeScript"
+            ],
+            "postedDate": "2024-02-14T09:15:00Z"
+        },
+        {
+            "id": 4,
+            "title": "UI/UX Designer",
+            "companyId": 1,
+            "companyName": "Tech Solutions Inc.",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 110000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Figma",
+                "Adobe XD",
+                "CSS"
+            ],
+            "postedDate": "2024-02-18T14:20:00Z"
+        },
+        {
+            "id": 5,
+            "title": "DevOps Architect",
+            "companyId": 4,
+            "companyName": "CloudScale",
+            "location": "Seattle, WA",
+            "jobType": "Remote",
+            "salary": 175000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "AWS",
+                "Kubernetes",
+                "Terraform"
+            ],
+            "postedDate": "2024-02-20T08:00:00Z"
+        },
+        {
+            "id": 6,
+            "title": "Software Engineer Intern",
+            "companyId": 2,
+            "companyName": "Data Flow Systems",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 45000,
+            "experienceLevel": "Internship",
+            "skills": [
+                "Python",
+                "Algorithms",
+                "Git"
+            ],
+            "postedDate": "2024-02-10T16:45:00Z"
+        },
+        {
+            "id": 7,
+            "title": "Product Manager",
+            "companyId": 3,
+            "companyName": "InnoVentures",
+            "location": "Chicago, IL",
+            "jobType": "Onsite",
+            "salary": 140000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Agile",
+                "Jira",
+                "Strategy"
+            ],
+            "postedDate": "2024-02-12T10:30:00Z"
+        },
+        {
+            "id": 8,
+            "title": "QA Automation Engineer",
+            "companyId": 5,
+            "companyName": "SecureApps",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 105000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Selenium",
+                "JavaScript",
+                "Cypress"
+            ],
+            "postedDate": "2024-02-19T13:10:00Z"
+        },
+        {
+            "id": 9,
+            "title": "Data Scientist",
+            "companyId": 4,
+            "companyName": "CloudScale",
+            "location": "Boston, MA",
+            "jobType": "Hybrid",
+            "salary": 135000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "Pandas"
+            ],
+            "postedDate": "2024-02-17T11:00:00Z"
+        },
+        {
+            "id": 10,
+            "title": "Mobile Developer (React Native)",
+            "companyId": 1,
+            "companyName": "Tech Solutions Inc.",
+            "location": "New York, NY",
+            "jobType": "Hybrid",
+            "salary": 130000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "React Native",
+                "TypeScript",
+                "Redux"
+            ],
+            "postedDate": "2024-02-21T09:40:00Z"
+        },
+        {
+            "id": 11,
+            "title": "Frontend Software Engineer",
+            "companyId": 5,
+            "companyName": "SecureApps",
+            "location": "San Diego, CA",
+            "jobType": "Remote",
+            "salary": 115000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "React",
+                "JavaScript",
+                "Redux"
+            ],
+            "postedDate": "2024-02-22T15:20:00Z"
+        },
+        {
+            "id": 12,
+            "title": "Cloud Security Specialist",
+            "companyId": 5,
+            "companyName": "SecureApps",
+            "location": "Washington, DC",
+            "jobType": "Onsite",
+            "salary": 160000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "AWS",
+                "Security",
+                "Python"
+            ],
+            "postedDate": "2024-02-11T12:00:00Z"
+        },
+        {
+            "id": 13,
+            "title": "Marketing Analytics Manager",
+            "companyId": 6,
+            "companyName": "GrowthTech",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 98000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "SQL",
+                "Tableau",
+                "Excel"
+            ],
+            "postedDate": "2024-02-13T10:00:00Z"
+        },
+        {
+            "id": 14,
+            "title": "Backend Systems Architect",
+            "companyId": 4,
+            "companyName": "CloudScale",
+            "location": "Seattle, WA",
+            "jobType": "Hybrid",
+            "salary": 185000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Go",
+                "Distributed Systems",
+                "PostgreSQL"
+            ],
+            "postedDate": "2024-02-09T08:30:00Z"
+        },
+        {
+            "id": 15,
+            "title": "Graphic Designer",
+            "companyId": 6,
+            "companyName": "GrowthTech",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 75000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Photoshop",
+                "Illustrator",
+                "Brand Identity"
+            ],
+            "postedDate": "2024-02-08T11:45:00Z"
+        },
+        {
+            "id": 16,
+            "title": "Database Administrator",
+            "companyId": 2,
+            "companyName": "Data Flow Systems",
+            "location": "San Francisco, CA",
+            "jobType": "Onsite",
+            "salary": 145000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "PostgreSQL",
+                "MongoDB",
+                "Linux"
+            ],
+            "postedDate": "2024-02-07T09:00:00Z"
+        },
+        {
+            "id": 17,
+            "title": "React Frontend Developer",
+            "companyId": 7,
+            "companyName": "WebMasters",
+            "location": "Miami, FL",
+            "jobType": "Remote",
+            "salary": 125000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "React",
+                "TypeScript",
+                "Next.js"
+            ],
+            "postedDate": "2024-02-23T08:00:00Z"
+        },
+        {
+            "id": 18,
+            "title": "Node.js Developer",
+            "companyId": 7,
+            "companyName": "WebMasters",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 100000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Node.js",
+                "Express",
+                "GraphQL"
+            ],
+            "postedDate": "2024-02-23T08:30:00Z"
+        },
+        {
+            "id": 19,
+            "title": "Full Stack Engineer (Intern)",
+            "companyId": 8,
+            "companyName": "FutureScale",
+            "location": "London, UK",
+            "jobType": "Hybrid",
+            "salary": 40000,
+            "experienceLevel": "Internship",
+            "skills": [
+                "React",
+                "Python",
+                "Docker"
+            ],
+            "postedDate": "2024-02-23T09:00:00Z"
+        },
+        {
+            "id": 20,
+            "title": "Cybersecurity Analyst",
+            "companyId": 8,
+            "companyName": "FutureScale",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 130000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Network Security",
+                "Pentesting",
+                "Python"
+            ],
+            "postedDate": "2024-02-23T10:00:00Z"
+        },
+        {
+            "id": 21,
+            "title": "Site Reliability Engineer",
+            "companyId": 4,
+            "companyName": "CloudScale",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 165000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Python",
+                "Terraform",
+                "Monitoring"
+            ],
+            "postedDate": "2024-02-23T10:30:00Z"
+        },
+        {
+            "id": 22,
+            "title": "Systems Engineer",
+            "companyId": 1,
+            "companyName": "Tech Solutions Inc.",
+            "location": "Chicago, IL",
+            "jobType": "Onsite",
+            "salary": 115000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Linux",
+                "Python",
+                "Bash"
+            ],
+            "postedDate": "2024-02-23T11:00:00Z"
+        },
+        {
+            "id": 23,
+            "title": "Artificial Intelligence Engineer",
+            "companyId": 4,
+            "companyName": "CloudScale",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 190000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Python",
+                "PyTorch",
+                "NLP"
+            ],
+            "postedDate": "2024-02-23T11:30:00Z"
+        },
+        {
+            "id": 24,
+            "title": "Blockchain Developer",
+            "companyId": 3,
+            "companyName": "InnoVentures",
+            "location": "New York, NY",
+            "jobType": "Hybrid",
+            "salary": 155000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Solidity",
+                "Ethereum",
+                "Go"
+            ],
+            "postedDate": "2024-02-23T12:00:00Z"
+        },
+        {
+            "id": 25,
+            "title": "Web Developer",
+            "companyId": 7,
+            "companyName": "WebMasters",
+            "location": "London, UK",
+            "jobType": "Remote",
+            "salary": 85000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "postedDate": "2024-02-23T12:30:00Z"
+        },
+        {
+            "id": 26,
+            "title": "Digital Marketer",
+            "companyId": 6,
+            "companyName": "GrowthTech",
+            "location": "Miami, FL",
+            "jobType": "Onsite",
+            "salary": 70000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "SEO",
+                "SEM",
+                "Content Strategy"
+            ],
+            "postedDate": "2024-02-23T13:00:00Z"
+        },
+        {
+            "id": 27,
+            "title": "Technical Writer",
+            "companyId": 2,
+            "companyName": "Data Flow Systems",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 80000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Writing",
+                "Markdown",
+                "Documentation"
+            ],
+            "postedDate": "2024-02-23T13:30:00Z"
+        },
+        {
+            "id": 28,
+            "title": "HR Manager",
+            "companyId": 8,
+            "companyName": "FutureScale",
+            "location": "Chicago, IL",
+            "jobType": "Onsite",
+            "salary": 105000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Management",
+                "Payroll",
+                "Recruitment"
+            ],
+            "postedDate": "2024-02-23T14:00:00Z"
+        },
+        {
+            "id": 29,
+            "title": "Sales Representative",
+            "companyId": 3,
+            "companyName": "InnoVentures",
+            "location": "Austin, TX",
+            "jobType": "Hybrid",
+            "salary": 65000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Sales",
+                "CRM",
+                "Negotiation"
+            ],
+            "postedDate": "2024-02-23T14:30:00Z"
+        },
+        {
+            "id": 30,
+            "title": "Community Manager",
+            "companyId": 6,
+            "companyName": "GrowthTech",
+            "location": "Remote",
+            "jobType": "Remote",
+            "salary": 60000,
+            "experienceLevel": "Junior",
+            "skills": [
+                "Social Media",
+                "Communication",
+                "Events"
+            ],
+            "postedDate": "2024-02-23T15:00:00Z"
+        },
+        {
+            "id": 31,
+            "title": "Information Security Officer",
+            "companyId": 5,
+            "companyName": "SecureApps",
+            "location": "New York, NY",
+            "jobType": "Onsite",
+            "salary": 170000,
+            "experienceLevel": "Senior",
+            "skills": [
+                "Security",
+                "Compliance",
+                "Risk Management"
+            ],
+            "postedDate": "2024-02-23T15:30:00Z"
+        }
+    ],
+    "companies": [
+        {
+            "id": 1,
+            "name": "Tech Solutions Inc.",
+            "size": "1000+",
+            "description": "A leading provider of innovative tech solutions."
+        },
+        {
+            "id": 2,
+            "name": "Data Flow Systems",
+            "size": "500-1000",
+            "description": "High-performance data management systems."
+        },
+        {
+            "id": 3,
+            "name": "InnoVentures",
+            "size": "100-500",
+            "description": "Boutique venture firm specializing in AI."
+        },
+        {
+            "id": 4,
+            "name": "CloudScale",
+            "size": "2000+",
+            "description": "Global leader in cloud infrastructure."
+        },
+        {
+            "id": 5,
+            "name": "SecureApps",
+            "size": "100-200",
+            "description": "Cybersecurity-first application development."
+        },
+        {
+            "id": 6,
+            "name": "GrowthTech",
+            "size": "50-100",
+            "description": "Data-driven marketing and growth solutions."
+        },
+        {
+            "id": 7,
+            "name": "WebMasters",
+            "size": "10-50",
+            "description": "Premium web development agency."
+        },
+        {
+            "id": 8,
+            "name": "FutureScale",
+            "size": "500-1000",
+            "description": "Tomorrow's technology, scaled today."
+        }
+    ]
+}
